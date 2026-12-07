@@ -1,0 +1,9 @@
+{
+  "title": "Garden Party",
+  "description": "Example bring-your-own track: a laid-back strum in G.",
+  "instrumental": "instrumental.ogg",
+  "melody": "melody.mid",
+  "start": 0.0,
+  "end": 23.4783,
+  "max_passes": 3
+}

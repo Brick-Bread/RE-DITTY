@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RE-DITTY: send a message that sings</title>
+  <!--SHARE-->
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎵</text></svg>">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1><span class="logo">RE·DITTY</span></h1>
+      <p class="tag">Type a message. Pick a tune. It sings.</p>
+    </header>
+
+    <section id="compose" class="card">
+      <label for="text" class="label">Your message</label>
+      <textarea id="text" maxlength="140" rows="3" placeholder="Happy birthday Sam, you are wonderful!"></textarea>
+      <div class="count"><span id="count">0</span>/140</div>
+
+      <div class="label">Pick a tune</div>
+      <div id="songs" class="songs" role="radiogroup" aria-label="Tunes"></div>
+
+      <button id="sing" class="sing" disabled>Sing it ♪</button>
+      <p id="error" class="error" hidden></p>
+    </section>
+
+    <section id="player" class="card player" hidden>
+      <div class="from" id="from">A ditty for you</div>
+      <div id="lyrics" class="lyrics"></div>
+      <audio id="audio" controls preload="auto"></audio>
+      <div class="actions">
+        <button id="share" class="ghost">Share link</button>
+        <a id="download" class="ghost" download>Download MP3</a>
+        <button id="again" class="ghost">Make another</button>
+      </div>
+      <p id="copied" class="copied" hidden>Link copied!</p>
+    </section>
+
+    <footer>
+      Open-source remake of the text-to-song idea. Voice by <a href="https://github.com/OHF-Voice/piper1-gpl">Piper</a>,
+      pitch by <a href="https://github.com/mmorise/World">WORLD</a>.
+    </footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

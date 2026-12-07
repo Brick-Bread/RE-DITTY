@@ -1,0 +1,13 @@
+{
+  "order": 1,
+  "title": "Sunshine Postcard",
+  "description": "Bright, bouncy pop. Good for birthdays and good news.",
+  "bpm": 112,
+  "beats_per_bar": 4,
+  "intro_bars": 1,
+  "style": "pop",
+  "max_passes": 3,
+  "chords": "C G Am F C G Am G",
+  "end_chord": "C",
+  "melody": "E4:0.5 G4:0.5 G4:0.5 A4:0.5 G4:1 E4:1 D4:0.5 E4:0.5 G4:1 D4:1 R:1 | C4:0.5 E4:0.5 A4:0.5 G4:0.5 E4:1 C4:1 D4:0.5 E4:0.5 F4:1 E4:1 R:1 | G4:0.5 G4:0.5 A4:0.5 C5:0.5 B4:1 G4:1 A4:0.5 G4:0.5 E4:1 D4:1 R:1 | E4:0.5 G4:0.5 A4:0.5 G4:0.5 E4:1 D4:1 D4:0.5 E4:0.5 D4:1 C4:1.5 R:0.5"
+}

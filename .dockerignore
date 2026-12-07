@@ -1,0 +1,7 @@
+.git
+.venv
+venv
+data
+voices
+__pycache__
+*.pyc
